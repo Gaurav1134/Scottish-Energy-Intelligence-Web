@@ -1,0 +1,10 @@
+{
+    "analysis_period": "Q3 2025",
+    "total_assessments": 46342,
+    "efficient_assessments": 30886,
+    "inefficient_assessments": 15456,
+    "efficient_percentage": 66.65,
+    "inefficient_percentage": 33.35,
+    "mean_current_epc": 70.84,
+    "mean_potential_epc": 78.67
+}

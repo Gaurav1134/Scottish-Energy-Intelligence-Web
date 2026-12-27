@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.streamlit/secrets.toml
+data/raw/
+data/processed/
+*.duckdb
+*.zip
+*.pyc
+*.pkl
+!/models/best_energy_model.pkl
